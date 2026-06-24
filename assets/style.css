@@ -1,0 +1,89 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    display: felx;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card{
+
+    width: 350px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover{
+
+    transform: translateY(-30px);
+}
+
+.card__content{
+
+    padding: 20px;
+}
+
+.card__image{
+
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card__content{
+
+    padding: 15px;
+}
+
+.card__title{
+
+    margin: 0 0 10px 0;
+    font-size: 1.5rem;
+    margin: 0 0 10px 0;
+}
+
+.card__description{
+
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.4;
+    margin: 0 0 15px 0;
+
+}
+
+.card__actions {
+
+    padding: 0 20px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card__button{
+    flex-glow: 1;
+    padding: 10px ;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;;
+
+}
+
+.card__button--primary{
+    background-color: #007bff;
+    color: #fff;
+}
+
+.card__button--primary:hover{
+    background-color: #0056b3;
+}
+
+.card__button--secondary{
+    background-color: #6c757d;
+    color: #fff;
+}
